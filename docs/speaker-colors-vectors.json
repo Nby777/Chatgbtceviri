@@ -1,0 +1,151 @@
+{
+ "palette": [
+  "#FD736D",
+  "#FEA757",
+  "#FEDD3C",
+  "#9BE759",
+  "#1EE4B2",
+  "#2AD5E5",
+  "#49B5FA",
+  "#8F9BFB",
+  "#D482FF",
+  "#F76AB7"
+ ],
+ "hues": [
+  25,
+  61,
+  97,
+  133,
+  169,
+  205,
+  241,
+  277,
+  313,
+  349
+ ],
+ "minHueGap": 72,
+ "sequence": [
+  {
+   "name": "Mattia",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Lucia",
+   "color": "#2AD5E5"
+  },
+  {
+   "name": "Mattla",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Mattia.",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "MATTIA",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Boobie",
+   "color": "#FEDD3C"
+  },
+  {
+   "name": "Jason",
+   "color": "#8F9BFB"
+  },
+  {
+   "name": "Cal",
+   "color": "#FEA757"
+  },
+  {
+   "name": "Raul",
+   "color": "#FD736D"
+  },
+  {
+   "name": "Brian",
+   "color": "#9BE759"
+  },
+  {
+   "name": "Mattia",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Lucia:",
+   "color": "#2AD5E5"
+  },
+  {
+   "name": "Jasen",
+   "color": "#8F9BFB"
+  },
+  {
+   "name": "Dre'Quan",
+   "color": "#1EE4B2"
+  },
+  {
+   "name": "Bae-Luxe",
+   "color": "#49B5FA"
+  },
+  {
+   "name": "Lori",
+   "color": "#D482FF"
+  },
+  {
+   "name": "Cal",
+   "color": "#FEA757"
+  }
+ ],
+ "gta6": [
+  {
+   "name": "Lucia",
+   "color": "#2AD5E5"
+  },
+  {
+   "name": "Jason",
+   "color": "#FD736D"
+  },
+  {
+   "name": "Cal",
+   "color": "#FEDD3C"
+  },
+  {
+   "name": "Yolanda",
+   "color": "#8F9BFB"
+  },
+  {
+   "name": "CO Wilson",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Stefanie Gates",
+   "color": "#9BE759"
+  },
+  {
+   "name": "Donnie",
+   "color": "#49B5FA"
+  },
+  {
+   "name": "Brian",
+   "color": "#FEA757"
+  },
+  {
+   "name": "Officer Gutierrez",
+   "color": "#D482FF"
+  },
+  {
+   "name": "Boobie",
+   "color": "#1EE4B2"
+  },
+  {
+   "name": "Raul",
+   "color": "#F76AB7"
+  },
+  {
+   "name": "Lucia",
+   "color": "#2AD5E5"
+  },
+  {
+   "name": "JASON",
+   "color": "#FD736D"
+  }
+ ]
+}
